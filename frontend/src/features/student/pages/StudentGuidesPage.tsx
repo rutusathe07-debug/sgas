@@ -85,6 +85,7 @@ export default function StudentGuidesPage() {
                   <p className="text-xs uppercase tracking-[0.2em] text-slate-400">Qualification</p>
                   <p className="mt-1 font-medium text-slate-800 dark:text-white">
                     {guide.qualification || "-"}
+                    
                   </p>
                 </div>
               </div>
